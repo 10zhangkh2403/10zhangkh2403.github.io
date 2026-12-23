@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖舞热门舞蹈_抖音热舞教程_舞蹈挑战热门排行</title>
+<meta name="description" content="抖舞热门舞蹈聚合平台，追踪抖音热门舞蹈趋势，提供热舞分解教程、手势舞挑战榜与舞者创作指南，助你跟上每一次热门舞蹈。">
+<meta name="keywords" content="抖舞,热门舞蹈,抖音舞蹈,热舞教程,手势舞,舞蹈挑战">
+<link rel="canonical" href="https://www.douwu-hotdance.example/">
+<meta property="og:title" content="抖舞热门舞蹈_抖音热舞教程_舞蹈挑战热门排行">
+<meta property="og:description" content="追踪抖音热门舞蹈趋势，热舞分解教程、手势舞挑战榜与舞者创作指南一站查看。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ff3d71">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抖舞热门舞蹈",
+  "alternateName": "抖舞",
+  "url": "https://www.douwu-hotdance.example/",
+  "description": "抖舞热门舞蹈趋势与教程平台，聚合抖音热门舞蹈、手势舞与舞蹈挑战内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Organization", "name": "抖舞热门舞蹈工作室"},
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douwu-hotdance.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#ff3d71;
+  --brand-2:#7b3ff2;
+  --brand-soft:#ffeef3;
+  --ink:#161b28;
+  --ink-2:#3c4457;
+  --ink-3:#6b7386;
+  --line:#e6e9f2;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --ok:#12a150;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(22,27,40,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem;border-radius:10px}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.5px}
+.logo .dot{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));font-size:1.05rem;font-weight:900;
+}
+.logo span.brand-txt{background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+.nav a[aria-current="true"]{color:var(--brand);background:var(--brand-soft)}
+.burger{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:12px;
+  width:44px;height:44px;cursor:pointer;color:var(--ink-2);
+}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 12% -10%,#ffe3ec 0%,rgba(255,227,236,0) 60%),
+             radial-gradient(900px 480px at 92% 0%,#e9e0ff 0%,rgba(233,224,255,0) 62%),
+             linear-gradient(180deg,#fdf3f7,#f7f8fc 78%);
+}
+.hero-in{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-weight:700;font-size:.82rem;padding:.35rem .8rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(255,61,113,.12);
+}
+.hero h1{font-size:clamp(1.85rem,1.3rem + 2.6vw,3.05rem);margin-top:1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,.95rem + .3vw,1.12rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;cursor:pointer;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.96rem;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(255,61,113,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(255,61,113,.34);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--ink);line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:var(--ink-3)}
+.hero-art{position:relative}
+.hero-art img{border-radius:26px;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-float{
+  position:absolute;left:-.8rem;bottom:1.2rem;background:#fff;border-radius:16px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.55rem;font-size:.86rem;font-weight:700;
+}
+.hero-float .pulse{width:9px;height:9px;border-radius:50%;background:var(--brand);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,61,113,.5)}70%{box-shadow:0 0 0 10px rgba(255,61,113,0)}100%{box-shadow:0 0 0 0 rgba(255,61,113,0)}}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head p{color:var(--ink-3);margin-bottom:0}
+
+/* trending list */
+.trend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.trend-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.trend-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ffd0dd}
+.trend-card:focus-within{box-shadow:0 0 0 3px #ffe0ea}
+.trend-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#f1f2f8}
+.trend-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.trend-card:hover .trend-thumb img{transform:scale(1.06)}
+.rank{
+  position:absolute;top:.7rem;left:.7rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:900;font-size:.82rem;padding:.2rem .6rem;border-radius:8px;
+}
+.trend-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.trend-body h3{margin-bottom:.35rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.tag{font-size:.76rem;font-weight:700;color:var(--brand-2);background:#f2ecff;border-radius:999px;padding:.12rem .6rem}
+.trend-body p{color:var(--ink-2);font-size:.94rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;font-family:inherit;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.like-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;width:36px;height:36px;cursor:pointer;
+  color:var(--ink-3);font-size:1rem;line-height:1;transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn.on{background:#f2ecff;border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.copy-btn{
+  margin-left:auto;border:none;background:transparent;color:var(--ink-3);font-size:.82rem;cursor:pointer;
+  font-family:inherit;font-weight:700;padding:.3rem .4rem;border-radius:8px;transition:color .18s,background .18s;
+}
+.copy-btn:hover{color:var(--brand);background:var(--brand-soft)}
+.copy-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;min-width:240px;flex:1 1 240px;
+}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.95rem;width:100%;background:transparent;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px #ffe0ea}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-family:inherit;font-weight:700;
+  font-size:.86rem;padding:.42rem .95rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin-bottom:1.2rem}
+.empty{
+  padding:2.4rem 1rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;list-style:none;padding:0;margin:0}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.steps li:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.steps .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;font-weight:900;
+  color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));margin-bottom:.6rem;
+}
+.steps li p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* news */
+.news-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:1.6rem;align-items:start}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-main .pad{padding:1.3rem 1.35rem 1.5rem}
+.news-meta{font-size:.82rem;color:var(--ink-3);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.5rem}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;transition:border-color .2s,transform .2s;
+}
+.news-list li:hover{border-color:#ffd0dd;transform:translateX(3px)}
+.news-list h3{font-size:1rem;margin-bottom:.2rem}
+.news-list p{margin:0;font-size:.88rem;color:var(--ink-3)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.9rem}
+.gallery figure{
+  margin:0;position:relative;border-radius:16px;overflow:hidden;background:#eceefa;
+  transition:transform .25s,box-shadow .25s;
+}
+.gallery figure:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.gallery img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.gallery figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1.6rem .8rem .7rem;color:#fff;font-size:.86rem;font-weight:700;
+  background:linear-gradient(180deg,rgba(10,12,20,0),rgba(10,12,20,.78));
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .9rem;transition:border-color .2s}
+.faq details[open]{border-color:#ffd0dd}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:900;font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"－"}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:4px;border-radius:8px}
+.faq p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2a1030,#3a1552 55%,#5a1f6e);color:#fff;border-radius:26px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#e9dcf5;margin:0}
+.cta .btn-primary{background:#fff;color:var(--brand-2);box-shadow:none}
+.cta .btn-primary:hover{box-shadow:0 12px 26px rgba(0,0,0,.25)}
+
+/* footer */
+footer{background:#12141f;color:#c7ccdb;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#c7ccdb;font-size:.92rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #262a3a;margin-top:1.8rem;padding-top:1.1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8d94ab}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#161b28;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:700;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(255,61,113,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* media */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1}
+  .news-layout{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid;place-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .9rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 18px 30px rgba(22,27,40,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .8rem}
+  .head-in{position:relative}
+  .hero-float{left:.6rem;bottom:.6rem;font-size:.8rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="抖舞 首页">
+      <span class="dot" aria-hidden="true">抖</span>
+      <span class="brand-txt">抖舞</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="打开导航菜单">☰</button>
+    <nav class="nav" id="nav" aria-label="页内导航">
+      <a href="#trend">热门榜单</a>
+      <a href="#tutorial">热舞教程</a>
+      <a href="#news">舞圈动态</a>
+      <a href="#scene">舞者风采</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入抖舞</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <span class="badge"><span aria-hidden="true">●</span> 2026 年 12 月 3 日 · 热门舞蹈追踪中</span>
+        <h1>抖舞热门舞蹈：<em>跟上每一次全民起舞</em>的节奏</h1>
+        <p class="hero-lead">抖舞是一个专注热门舞蹈的内容工作室。我们每天拆解抖音上正在发酵的舞蹈动作，把复杂的卡点、手势与队形讲成三分钟能学会的分解步骤，也记录舞者从一条练习视频到一次全民挑战的完整过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#trend">查看热门舞蹈榜</a>
+          <a class="btn btn-ghost" href="#tutorial">从零学分解</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="danceCount">128</strong><span>周内追踪热门舞蹈</span></div>
+          <div><strong id="learnCount">4.2万</strong><span>舞者跟着完成练习</span></div>
+          <div><strong>36</strong><span>位常驻编舞师</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=70" alt="年轻舞者在城市广场上完成抖舞热门舞蹈的卡点动作" width="900" height="650" loading="eager">
+        <div class="hero-float"><span class="pulse" aria-hidden="true"></span> 热门舞蹈实时更新中</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="trend" aria-labelledby="trend-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Trending Now</div>
+        <h2 id="trend-h">本周热门舞蹈榜单</h2>
+        <p>榜单依据动作完整度、翻跳量与评论互动综合排序，每一条都附带难易度与最易上手的入点。你可以用下方标签筛选，也可以直接搜索你正在学的热门舞蹈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="searchInput">搜索热门舞蹈</label>
+          <input id="searchInput" type="search" placeholder="搜索舞蹈名称，例如：手势舞、卡点" autocomplete="off">
+        </div>
+        <button class="chip on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="卡点" aria-pressed="false">卡点舞</button>
+        <button class="chip" data-filter="手势" aria-pressed="false">手势舞</button>
+        <button class="chip" data-filter="国风" aria-pressed="false">国风舞</button>
+        <button class="chip" data-filter="双人" aria-pressed="false">双人舞</button>
+      </div>
+      <p class="filter-note" id="filterNote" role="status">当前显示全部 8 支热门舞蹈</p>
+
+      <div class="trend-grid" id="trendGrid">
+        <article class="trend-card" data-tags="卡点 双人">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="两位舞者表演双人卡点舞，热门舞蹈动作同步完成" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 1</span>
+          </div>
+          <div class="trend-body">
+            <h3>双人镜像卡点</h3>
+            <div class="tags"><span class="tag">卡点</span><span class="tag">双人</span><span class="tag">中等</span></div>
+            <p>八拍节奏里的镜像换位，核心在于两个人的落点差半拍。适合默契度高的搭档，一周练习即可完整呈现。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1824" aria-pressed="false">♥ <span>1824</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 双人镜像卡点">☆</button>
+              <button class="copy-btn" data-copy="双人镜像卡点">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="手势 卡点">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="舞者用双手完成手势舞热门舞蹈的连贯动作" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 2</span>
+          </div>
+          <div class="trend-body">
+            <h3>慢速手势叙事舞</h3>
+            <div class="tags"><span class="tag">手势</span><span class="tag">入门</span></div>
+            <p>只用手腕与指尖讲故事，节奏舒缓、镜头友好，是新手进入热门舞蹈的第一支推荐曲目，坐姿站立皆可练。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="2360" aria-pressed="false">♥ <span>2360</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 慢速手势叙事舞">☆</button>
+              <button class="copy-btn" data-copy="慢速手势叙事舞">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="国风">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="舞者身着国风服饰展示热门舞蹈的转身与甩袖" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 3</span>
+          </div>
+          <div class="trend-body">
+            <h3>国风折扇甩袖</h3>
+            <div class="tags"><span class="tag">国风</span><span class="tag">进阶</span></div>
+            <p>把古典身韵嫁接到流行节拍，扇面开合对时。难点在腰胯发力与眼神走位，建议先徒手练再上道具。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1498" aria-pressed="false">♥ <span>1498</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 国风折扇甩袖">☆</button>
+              <button class="copy-btn" data-copy="国风折扇甩袖">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="卡点">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="舞者在练习室完成快速卡点舞的定格动作" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 4</span>
+          </div>
+          <div class="trend-body">
+            <h3>高频卡点定格</h3>
+            <div class="tags"><span class="tag">卡点</span><span class="tag">进阶</span></div>
+            <p>每两拍一个定格，考验爆发力与收力。热门舞蹈里辨识度最高的一支，但连拍时容易抢拍，需拆分慢练。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="975" aria-pressed="false">♥ <span>975</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 高频卡点定格">☆</button>
+              <button class="copy-btn" data-copy="高频卡点定格">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="手势">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=700&q=70" alt="舞者以手势舞配合节拍呈现热门舞蹈片段" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 5</span>
+          </div>
+          <div class="trend-body">
+            <h3>单手循环手势舞</h3>
+            <div class="tags"><span class="tag">手势</span><span class="tag">入门</span></div>
+            <p>单侧手臂完成循环动作，另一半可自由摆放，减少镜头遮挡。适合在通勤、午后空闲时反复练习。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1312" aria-pressed="false">♥ <span>1312</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 单手循环手势舞">☆</button>
+              <button class="copy-btn" data-copy="单手循环手势舞">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="国风 双人">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=70" alt="双人国风热门舞蹈在舞台灯光下同步起舞" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 6</span>
+          </div>
+          <div class="trend-body">
+            <h3>双人国风对舞</h3>
+            <div class="tags"><span class="tag">国风</span><span class="tag">双人</span><span class="tag">中等</span></div>
+            <p>一问一答式的对舞结构，动作交替而非同步。排练重点是站位间距，否则转身时容易碰到对方。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="864" aria-pressed="false">♥ <span>864</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 双人国风对舞">☆</button>
+              <button class="copy-btn" data-copy="双人国风对舞">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="卡点 手势">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="舞者用手势与步伐结合的卡点舞动作练习" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 7</span>
+          </div>
+          <div class="trend-body">
+            <h3>手势加踏步组合</h3>
+            <div class="tags"><span class="tag">手势</span><span class="tag">卡点</span><span class="tag">中等</span></div>
+            <p>手势为主、踏步为辅，适合小空间拍摄。上半身动作密度高，建议对着镜子先固定视线落点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1102" aria-pressed="false">♥ <span>1102</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 手势加踏步组合">☆</button>
+              <button class="copy-btn" data-copy="手势加踏步组合">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="trend-card" data-tags="双人">
+          <div class="trend-thumb">
+            <img src="https://images.unsplash.com/photo-1519068737630-e6a6f1a0e0e5?auto=format&fit=crop&w=700&q=70" alt="两位舞者在户外完成热门舞蹈的双人呼应动作" loading="lazy" width="700" height="440">
+            <span class="rank">TOP 8</span>
+          </div>
+          <div class="trend-body">
+            <h3>错位呼应双人舞</h3>
+            <div class="tags"><span class="tag">双人</span><span class="tag">入门</span></div>
+            <p>一人主跳一人呼应，强弱交替。动作量不大但变化多，适合朋友合伙拍摄同一支热门舞蹈的两种版本。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="731" aria-pressed="false">♥ <span>731</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏 错位呼应双人舞">☆</button>
+              <button class="copy-btn" data-copy="错位呼应双人舞">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的热门舞蹈，换个关键词试试，例如“卡点”或“手势”。</div>
+    </div>
+  </section>
+
+  <section id="tutorial" aria-labelledby="tutorial-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Learning Path</div>
+        <h2 id="tutorial-h">三分钟学会一支热门舞蹈的拆解流程</h2>
+        <p>热门舞蹈看起来动作飞快，其实结构清楚。我们把这套拆解方法固定成四步，任何一支新上头的舞蹈都可以照做，先把节拍讲明白，再让身体跟上。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="num">1</span>
+          <h3>先听节拍，不看动作</h3>
+          <p>把音乐放大，用手指敲出重拍。多数热门舞蹈的动作落点都在重拍及其前半拍，节拍不明时，动作再好看也很难跳齐。</p>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <h3>拆八拍，逐段合上</h3>
+          <p>把整支舞蹈切成若干个八拍，一段段学。每段重复慢练十次，再与音乐合一次，比整段硬跟快得多，也更不容易记混。</p>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <h3>修细节，收力度</h3>
+          <p>手臂伸到位、脚尖定住、头不走神，这些是热门舞蹈在短视频里显得干净的关键。力度收得住，画面才立得住。</p>
+        </li>
+        <li>
+          <span class="num">4</span>
+          <h3>录下来，对照改</h3>
+          <p>正面录一遍，侧面录一遍，对照原版找差距。自己发现的问题往往比老师指出的更直接，改完再发，效果通常能翻倍。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Dance Journal</div>
+        <h2 id="news-h">舞圈动态与趋势观察</h2>
+        <p>热门舞蹈的更替速度越来越快，我们持续记录值得留意的创作方法、编舞师动向和平台上的新玩法，帮助你判断哪一支值得学、哪一支只是短暂热闹。</p>
+      </div>
+      <div class="news-layout">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=70" alt="编舞师在排练厅带领团队打磨热门舞蹈的队形变化" loading="lazy" width="900" height="506">
+          <div class="pad">
+            <div class="news-meta"><span>2026 年 12 月 1 日</span><span>趋势观察</span><span>阅读约 5 分钟</span></div>
+            <h3>热门舞蹈正在从“动作复制”转向“结构改编”</h3>
+            <p>过去一年里，最容易被反复翻跳的舞蹈，往往不是动作最难的，而是结构最清楚的。它们有明确的起势、推高、定格和收尾，镜头可以在任何一个八拍处切入都成立。编舞师把这种设计称为“可剪辑性”，也是近期热门舞蹈的共同特征。</p>
+            <p>同时，越来越多的创作者不再原封不动地复制动作，而是保留原版的核心卡点，替换掉自己的手势与神情，让作品带有个人痕迹。这种改编降低了学习门槛，也让同一支舞蹈在不同账号中呈现出完全不同的气质。</p>
+            <p>对正在学习的人来说，这意味着只要抓稳前三拍的节奏骨架，其余细节完全可以按自己的习惯调整。舞者不必追求百分点般的一致，理解动作背后的呼吸与重心，才是让热门舞蹈真正变好看的部分。</p>
+          </div>
+        </article>
+        <ul class="news-list">
+          <li>
+            <h3>手势舞的镜头语言更新</h3>
+            <p>近景构图与斜上机位成为主流，手部动作在画面中的层次感明显提升，许多手势向的热门舞蹈开始为此调整手臂高度。</p>
+          </li>
+          <li>
+            <h3>国风舞蹈的道具回归</h3>
+            <p>折扇、发带与短袖在国风类热门舞蹈中重新出现，道具开合的瞬间往往正好落在重拍上，形成天然的视觉记忆点。</p>
+          </li>
+          <li>
+            <h3>双人舞的间距控制</h3>
+            <p>多数双人热门舞蹈的排练时间都花在站位上，半臂的偏差就会让走位穿帮，先定好地面落点再练动作会更省力。</p>
+          </li>
+          <li>
+            <h3>练习室里流行起来的分段笔记</h3>
+            <p>用八拍编号记录动作要点，是目前最受欢迎的自学方式，笔记越短，回看时越容易把注意力留在动作本身。</p>
+          </li>
+          <li>
+            <h3>热门舞蹈的“安全重做”</h3>
+            <p>不少编舞师会为高难度动作准备简化版本，让不同水平的舞者都能完成同一支舞蹈，这一做法正在成为新的行业惯例。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="scene-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Dancers</div>
+        <h2 id="scene-h">舞者风采与场景纪实</h2>
+        <p>热门舞蹈的生命力来自真实的练习与拍摄现场。城市广场、舞蹈教室、黄昏的街角，都是这些动作被点亮的地方，也是我们持续跟拍的缘由。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=500&q=70" alt="舞蹈教室中练习热门舞蹈队形的舞者" loading="lazy" width="500" height="667">
+          <figcaption>练习室里的队形磨合</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=500&q=70" alt="街头舞者在黄昏时完成热门舞蹈的定格动作" loading="lazy" width="500" height="667">
+          <figcaption>黄昏街角的一次定格</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=500&q=70" alt="舞者跟随歌曲节拍练习卡点动作的瞬间" loading="lazy" width="500" height="667">
+          <figcaption>卡点重拍的腰胯发力</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=500&q=70" alt="年轻舞者在家中完成手势舞热门舞蹈拍摄" loading="lazy" width="500" height="667">
+          <figcaption>小空间里的手势叙事</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=500&q=70" alt="双人舞者在户外同步完成热门舞蹈的镜像段落" loading="lazy" width="500" height="667">
+          <figcaption>双人镜像的半拍之差</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=500&q=70" alt="舞者面向镜头完成国风热门舞蹈的转身动作" loading="lazy" width="500" height="667">
+          <figcaption>国风转身的视线走向</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-h">热门舞蹈常见问答</h2>
+        <p>关于学习节奏、拍摄方式和练习安排，这里整理了舞者最常问到的几个问题，点开即可查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>零基础能直接学热门舞蹈吗？</summary>
+          <p>可以。热门舞蹈的入门版本通常只包含三到四个基础动作，配合慢速音乐反复练习两周就能完整跟上。建议从手势类和慢速卡点类开始，先建立对节拍的感觉，再进入动作密度较高的曲目。</p>
+        </details>
+        <details>
+          <summary>每天练多久比较合适？</summary>
+          <p>二十分钟到三十分钟足够。前五分钟听节拍活动关节，中间十五分钟拆八拍练习，最后五分钟完整合一遍音乐。分散在多天练习，比一次性长时间硬练更容易形成肌肉记忆。</p>
+        </details>
+        <details>
+          <summary>为什么跟着原版跳总是抢拍？</summary>
+          <p>抢拍多数来自对重拍位置的误判。可以先只用脚打拍子、不做手上动作，把音乐里的低频落点听清楚，再把手势放进去。练习时把速度调到七成，节奏站稳后再回到原速。</p>
+        </details>
+        <details>
+          <summary>拍摄热门舞蹈需要注意什么？</summary>
+          <p>光线比设备更重要，面向自然光或侧光都能让动作轮廓更清楚。机位略高于腰线、镜头与身体保持两米左右的距离，既不会裁到手，也能留下判断走位的空间。背景尽量干净，让动作成为画面里最醒目的部分。</p>
+        </details>
+        <details>
+          <summary>双人舞找不到搭档怎么办？</summary>
+          <p>可以先把个人段完整练熟，再与搭档分段合。也可以选择错位呼应的版本，一人主跳、一人呼应，动作量对新手更友好。排练前先在地上标好站位，能省下大量磨合时间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-h">把你的热门舞蹈版本交给我们</h2>
+          <p>我们每周挑选舞者投稿的翻跳作品，配上节拍拆解与画面建议，整理成下一期热门舞蹈推荐。带上你的练习室、你的街角和你的版本，让更多人看到这支舞蹈的另一种可能。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">了解投稿方式</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>抖舞 · 热门舞蹈内容工作室</h3>
+        <p style="color:#9aa1b8;font-size:.92rem">持续追踪抖音热门舞蹈趋势，输出节拍拆解、动作教学与舞者纪事，让每一次跟节奏的学习都有清晰的路径。</p>
+      </div>
+      <div>
+        <h3>热门舞蹈</h3>
+        <ul>
+          <li><a href="#trend">本周热门舞蹈榜</a></li>
+          <li><a href="#trend">手势舞推荐</a></li>
+          <li><a href="#trend">卡点舞推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习内容</h3>
+        <ul>
+          <li><a href="#tutorial">四步拆解流程</a></li>
+          <li><a href="#news">趋势观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#scene">舞者风采</a></li>
+          <li><a href="#join">投稿与合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 抖舞热门舞蹈工作室 · 内容仅供学习交流</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a,i){
+            if(sections[i] === en.target){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('trendGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.trend-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '') + ' ' + card.textContent;
+      var matchTag = activeFilter === 'all' || (card.getAttribute('data-tags')||'').indexOf(activeFilter) > -1;
+      var matchQuery = q === '' || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+    note.textContent = '当前显示 ' + visible + ' 支热门舞蹈' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var span = likeBtn.querySelector('span');
+      var on = likeBtn.classList.toggle('on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      span.textContent = on ? base + 1 : base;
+      if(on) toast('已为好舞点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      favBtn.textContent = fav ? '★' : '☆';
+      toast(fav ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var name = copyBtn.getAttribute('data-copy') || '热门舞蹈';
+      var url = location.href.split('#')[0] + '#' + encodeURIComponent(name);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制：' + name); }, function(){ toast('复制失败，请手动复制地址栏'); });
+      } else {
+        toast('链接已复制：' + name);
+      }
+      return;
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
